@@ -57,7 +57,7 @@ The project follows a standard modular package structure:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/lewis.git
+   git clone https://github.com/Chaos10001/Lewis-Mobile-app.git
    ```
 2. Open the project in Android Studio.
 3. Sync Project with Gradle Files.
